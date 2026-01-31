@@ -1,0 +1,30 @@
+---
+title: Cómo logré 60 FPS estables usando WebWorkers
+date: 2026-01-26
+description: Un análisis profundo de la optimización de rendimiento en React Native.
+---
+
+# Introducción
+
+Después de semanas de depuración, encontré que el hilo principal estaba bloqueado. Aquí está la solución final y los resultados.
+
+Mira el antes y el después en esta demo interactiva:
+
+<SuperDemo 
+  videoId="dQw4w9WgXcQ" 
+  title="Optimización del Hilo Principal" 
+/>
+
+Como puedes observar en la gráfica de la derecha, la **latencia cayó drásticamente** de 250ms a 50ms en la etapa final, mientras que los FPS se estabilizaron en 60.
+
+El código clave para lograr esto fue mover el procesamiento pesado:
+
+```javascript
+// Antes: Bloqueaba la UI
+const data = heavyCalculation(input);
+
+// Después: WebWorker al rescate
+worker.postMessage(input);
+worker.onmessage = (e) => {
+  setData(e.data);
+};

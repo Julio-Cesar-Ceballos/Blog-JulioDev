@@ -1,0 +1,38 @@
+---
+title: "Bienvenido: Donde React se encuentra con Python"
+date: "2026-01-29"
+description: "La declaración de intenciones de este portfolio. ¿Por qué unir el desarrollo frontend moderno con la ciencia de datos?"
+---
+
+# Hola Mundo, versión 2026.
+
+Durante años, el desarrollo web y la ciencia de datos han vivido en silos separados. Los desarrolladores de frontend se preocupaban por los componentes y el estado, mientras que los científicos de datos vivían en Jupyter Notebooks lidiando con Pandas y Matplotlib.
+
+**Este blog es mi intento de romper esa barrera.**
+
+Aquí no solo verás cómo construir una interfaz bonita con **React** y **Tailwind CSS**, sino también cómo alimentar esa interfaz con datos reales procesados con **Python**.
+
+## ¿Qué puedes esperar?
+
+1.  **Tutoriales de React Native:** Cómo llevar tus habilidades de React al mundo móvil sin morir en el intento.
+2.  **Análisis de Datos Reales:** Tomaremos datasets públicos, los limpiaremos con Python y visualizaremos los resultados interactivamente en la web.
+3.  **Ingeniería de Software:** Patrones de diseño, testing y cómo escribir código que tu "yo del futuro" te agradezca.
+
+### Un pequeño ejemplo de código
+
+Aquí es donde brilla este blog. Podemos hablar el mismo idioma en dos mundos diferentes.
+
+#### El mundo del Frontend (React/Next.js)
+
+```jsx
+// components/DataVisualizer.jsx
+import { LineChart } from 'recharts';
+
+export const DataVisualizer = ({ data }) => {
+  // El frontend recibe los datos ya limpios y solo se preocupa por pintar
+  return (
+    <div className="p-4 bg-gray-900 rounded-xl">
+      <LineChart width={500} height={300} data={data} />
+    </div>
+  );
+};

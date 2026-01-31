@@ -1,0 +1,32 @@
+[
+    {
+        "day": "Lunes",
+        "users": 120,
+        "revenue": 450,
+        "avg_ticket": 3.75
+    },
+    {
+        "day": "Martes",
+        "users": 150,
+        "revenue": 520,
+        "avg_ticket": 3.47
+    },
+    {
+        "day": "Miércoles",
+        "users": 180,
+        "revenue": 610,
+        "avg_ticket": 3.39
+    },
+    {
+        "day": "Jueves",
+        "users": 210,
+        "revenue": 750,
+        "avg_ticket": 3.57
+    },
+    {
+        "day": "Viernes",
+        "users": 400,
+        "revenue": 1200,
+        "avg_ticket": 3.0
+    }
+]
